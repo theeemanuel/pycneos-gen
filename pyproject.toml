@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pycneos"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = ["numpy", "scipy>=1.12", "h5py", "lalsuite"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
