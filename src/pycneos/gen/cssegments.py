@@ -67,7 +67,11 @@ def build_eos(l):
 
 def draw(rng, mmax_min=1.97, cs2_max=1.1):
     """One accepted EOS in the same layout as nonparametric.draw, or raise Reject."""
-    l = sample_params(rng)
+    return evaluate(sample_params(rng), mmax_min, cs2_max)
+
+
+def evaluate(l, mmax_min=1.97, cs2_max=1.1):
+    """Build, solve and tabulate the EOS of logit c_s^2 l at X_NODES, or raise Reject."""
     eos = build_eos(l)
     if eos is None:
         raise Reject("eos_build_failed")

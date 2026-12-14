@@ -14,12 +14,12 @@ import multiprocessing as mp
 import h5py
 import numpy as np
 
-from . import causal, cssegments, nonparametric, ppolytrope, spectral
+from . import causal, cssegments, cssegments_pt, nonparametric, ppolytrope, spectral
 from .base import Reject
 from .spectral import N_EOS, S_MAX, silence_lalsim
 
 
-FAMILIES = {"spectral": spectral, "causal": causal, "ppolytrope": ppolytrope, "nonparametric": nonparametric, "cssegments": cssegments}
+FAMILIES = {"spectral": spectral, "causal": causal, "ppolytrope": ppolytrope, "nonparametric": nonparametric, "cssegments": cssegments, "cssegments_pt": cssegments_pt}
 
 
 def fields(family):
